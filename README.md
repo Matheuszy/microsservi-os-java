@@ -247,31 +247,49 @@ Gera uma autorização para o pedido informado.
 }
 
 Configuração centralizada
+
 Os arquivos da pasta configuracoes/ representam as propriedades centralizadas dos serviços.
 Principais valores definidos
+
 service-registry → porta 8081
+
 api-gateway → porta 8082
+
 config-server → porta 8888
+
 serviços de negócio → server.port=0 nas propriedades compartilhadas, permitindo instâncias aleatórias quando aplicável
+
 Dependências externas esperadas
+
 PostgreSQL
+
 RabbitMQ
+
 Servidor SMTP para envio de e-mails
+
 Repositório Git para o Config Server
 
 Como executar o projeto
+
 Execute os serviços nesta ordem:
+
 config-server
+
 service-registry
+
 ms-pagamentos
+
 ms-usuarios
+
 ms-pedidos
+
 api-gateway
 
 Acessos úteis
 Eureka Server: http://localhost:8081
 Config Server: http://localhost:8888
 API Gateway: http://localhost:8082
+
 
 Estrutura do repositório
 
@@ -286,17 +304,31 @@ microsserviços-java/
 └── README.md
 
 Tecnologias utilizadas
+
 Java 21
+
 Spring Boot 3.4.2
+
 Spring Cloud 2024.0.0
+
 Spring Data JPA
+
 Spring Cloud Config
+
 Spring Cloud Gateway
+
 Netflix Eureka
+
 OpenFeign
+
 Resilience4j
+
 RabbitMQ
+
 Flyway
+
 H2 Database
+
 PostgreSQL
+
 Spring Mail
